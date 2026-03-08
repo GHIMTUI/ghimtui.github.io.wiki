@@ -1,1 +1,1 @@
-copyright Ⓒ 2026_
+_copyright Ⓒ 2026_
